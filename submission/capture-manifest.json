@@ -1,0 +1,115 @@
+{
+  "url": "http://127.0.0.1:4178",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "screenshotCount": 21,
+  "screenshots": [
+    {
+      "filename": "01-resident-dashboard.png",
+      "title": "Resident dashboard",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "02-resident-document-requests.png",
+      "title": "Document requests",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "03-resident-document-request-form.png",
+      "title": "Document request form",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "04-resident-request-confirmation.png",
+      "title": "Submission confirmation",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "05-resident-request-tracking-pending.png",
+      "title": "Request tracking - Pending",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "06-resident-complaints.png",
+      "title": "Complaints and concerns",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "07-resident-complaint-form.png",
+      "title": "Complaint submission form",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "08-resident-appointments.png",
+      "title": "Appointments",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "09-resident-appointment-form.png",
+      "title": "Appointment request form",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "10-resident-announcements.png",
+      "title": "Announcements",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "11-resident-profile.png",
+      "title": "My profile",
+      "section": "Resident Portal"
+    },
+    {
+      "filename": "12-admin-dashboard.png",
+      "title": "Admin dashboard",
+      "section": "Admin Portal"
+    },
+    {
+      "filename": "13-admin-resident-management.png",
+      "title": "Resident management",
+      "section": "Admin Portal"
+    },
+    {
+      "filename": "14-admin-document-request-management.png",
+      "title": "Document request management",
+      "section": "Admin Portal"
+    },
+    {
+      "filename": "15-admin-document-request-details.png",
+      "title": "Request details",
+      "section": "Admin Portal"
+    },
+    {
+      "filename": "16-admin-document-approval-confirmation.png",
+      "title": "Approve request",
+      "section": "Admin Portal"
+    },
+    {
+      "filename": "17-admin-complaint-management.png",
+      "title": "Complaint management",
+      "section": "Admin Portal"
+    },
+    {
+      "filename": "18-admin-appointment-management.png",
+      "title": "Appointment management",
+      "section": "Admin Portal"
+    },
+    {
+      "filename": "19-admin-announcement-management.png",
+      "title": "Announcement management",
+      "section": "Admin Portal"
+    },
+    {
+      "filename": "20-admin-reports-analytics.png",
+      "title": "Reports and analytics",
+      "section": "Admin Portal"
+    },
+    {
+      "filename": "21-resident-request-tracking-approved.png",
+      "title": "Request tracking - Approved",
+      "section": "Resident Portal"
+    }
+  ]
+}
